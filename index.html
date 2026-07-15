@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#06090f" />
+    <meta name="description" content="BeatBot – tvoje DJ hudební knihovna." />
+    <link rel="manifest" href="public/manifest.webmanifest" />
+    <link rel="icon" href="public/icon.png" type="image/png" />
+    <link rel="stylesheet" href="src/styles.css" />
+    <title>BeatBot</title>
+  </head>
+  <body>
+    <div id="root">
+      <div class="app">
+        <main>
+          <section class="brand-hero">
+            <img class="team-logo" src="public/technologic-team.png" alt="Technologic Team">
+            <button class="settings-trigger" aria-label="Otevřít nastavení"><i></i><i></i><i></i></button>
+            <img src="public/logo-bot.png" alt="BeatBot">
+            <div class="brand-subtitle">BEATPORT + APPLE MUSIC SEARCH</div>
+          </section>
+          <section class="finder">
+            <div class="source-tabs"><button class="active" aria-label="Beatport"><img src="public/beatport.png" alt="Beatport"></button><button aria-label="Apple Music"><img src="public/apple-music.png" alt="Apple Music"></button></div>
+            <label>INTERPRET NEBO NÁZEV TRACKU</label>
+            <div class="finder-box"><input placeholder="Vyhledávání"><button class="find-button" aria-label="Hledat">⌕</button></div>
+          </section>
+          <section class="section">
+            <div class="section-head"><h2>Poslední hledání</h2><button>Zobrazit vše</button></div>
+            <article class="track"><div class="cover" style="--cover:#00a465"><span class="ui-icon">♫</span><span>Massano</span></div><div class="track-info"><b>The Feeling</b><small>Massano · Afterlife</small><div class="meta"><span>124 BPM</span><span>D Minor</span><span>Melodic House</span></div></div><button>♡</button></article>
+            <article class="track"><div class="cover" style="--cover:#493aa9"><span class="ui-icon">♫</span><span>Adam</span></div><div class="track-info"><b>Explorer</b><small>Adam Beyer · Drumcode</small><div class="meta"><span>130 BPM</span><span>G Minor</span><span>Techno</span></div></div><button>♡</button></article>
+            <article class="track"><div class="cover" style="--cover:#d72c32"><span class="ui-icon">♫</span><span>CamelPhat</span></div><div class="track-info"><b>For A Feeling</b><small>CamelPhat &amp; ARTBAT · Sony Music</small><div class="meta"><span>122 BPM</span><span>A Minor</span><span>Progressive</span></div></div><button>♡</button></article>
+          </section>
+          <section class="section"><div class="section-head"><h2>Tvoje playlisty</h2><button>Všechny</button></div><div class="playlist-grid">
+            <div class="playlist"><div style="--c:#04aa87"><span class="ui-icon">♫</span></div><b>TECHNO</b><small>28 tracků</small></div>
+            <div class="playlist"><div style="--c:#ac1fca"><span class="ui-icon">♫</span></div><b>MELODIC</b><small>42 tracků</small></div>
+            <div class="playlist"><div style="--c:#1464c8"><span class="ui-icon">♫</span></div><b>HOUSE</b><small>36 tracků</small></div>
+          </div></section>
+        </main>
+        <section class="dock-player"><div class="dock-wave"><time>01:24</time><div><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><time>06:41</time></div><div class="dock-controls"><button>♡</button><button>|◀</button><button class="dock-play">▶</button><button>▶|</button><button>⋮</button></div></section>
+        <nav><button class="active"><span class="ui-icon">⌂</span><span>Domů</span></button><button><span class="ui-icon">⌕</span><span>Hledat</span></button><button><span class="ui-icon">♫</span><span>Knihovna</span></button><button><span class="ui-icon">☷</span><span>Playlisty</span></button><button><span class="ui-icon">♙</span><span>Profil</span></button></nav>
+      </div>
+    </div>
+    <script src="src/standalone.js"></script>
+  </body>
+</html>

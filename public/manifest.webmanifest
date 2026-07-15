@@ -1,0 +1,11 @@
+{
+  "name": "BeatBot Music Library",
+  "short_name": "BeatBot",
+  "description": "Mobilní hudební knihovna pro DJe",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#06090f",
+  "theme_color": "#06090f",
+  "orientation": "portrait-primary",
+  "icons": [{ "src": "/icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }]
+}
